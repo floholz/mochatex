@@ -1,0 +1,9 @@
+.git
+.gitignore
+.idea
+.local
+testing/result/
+mochatex
+*.pdf
+README.md
+LICENSE
